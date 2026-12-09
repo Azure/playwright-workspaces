@@ -19,22 +19,17 @@ There you’ll learn how to:
 - Set up secure, region-aware test environments
 - Integrate with CI/CD
 
-## Playwright Cloud Browsers remote MCP (preview)
+## Playwright Cloud Browsers remote MCP
 
 The [Playwright Cloud Browsers remote MCP server](https://aka.ms/pww/mcp/docs)
 gives AI agents managed cloud browsers over Streamable HTTP. Agents can create a
 browser session, navigate and inspect pages, interact with elements, and close
 the session without installing Playwright or a browser locally.
 
-The remote MCP server is in **preview**, separately from the generally available
-Playwright Workspaces service. Preview features do not have a service-level
-agreement and are not recommended for production workloads.
-
 ### Prerequisites and authentication
 
-You need an Azure subscription, a Playwright workspace with access to the remote
-MCP preview, its region and workspace ID, and an identity with permission to use
-browser sessions in that workspace.
+You need an Azure subscription, a Playwright workspace, its region and workspace
+ID, and an identity with permission to use browser sessions in that workspace.
 
 Use the endpoint for your workspace's region:
 
